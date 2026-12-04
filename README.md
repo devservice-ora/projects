@@ -54,6 +54,8 @@ Resources, syllabi, lab manuals, and student project portfolios representing cou
         * [`CS-113-Students-Class-2-Projects-2022.pdf`](https://github.com/devservice-ora/projects/blob/main/CS-113-Students-Class-2-Projects-2022.pdf) — *Vending machine state-machine projects (Section 2).*
     * **2020:**
         * [`Academic advisor for student projects-2020.pdf`](https://github.com/devservice-ora/projects/blob/main/Academic%20advisor%20for%20student%20projects-2020.pdf) — *Supervision portfolio and project outcomes.*
+    * **2015:**
+        * [`Faculty Spotlight: Dr. Jim Pham`](https://github.com/devservice-ora/projects/blob/main/Ohlone-College-CS-Mashup-2015.md) — *Ohlone College Computer Science Mashup.*
     * **2008-2009:**
         * [`CS-104A-NET-Projects-2009.pdf`](https://github.com/devservice-ora/projects/blob/main/CS-104A-NET-Projects-2009.pdf) — *Web development and .NET-based student project outcomes.*
         * [`CS-104A-List of Projects-2008.pdf`](https://github.com/devservice-ora/projects/blob/main/CS-104A-List%20of%20Projects-2008.pdf) — *Archive of early design projects.*
