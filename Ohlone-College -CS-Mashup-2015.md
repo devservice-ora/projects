@@ -6,23 +6,19 @@
 
 ---
 
-[![Dr. Jim Pham — Ohlone College Computer Science Mashup (1:30)](https://github.com/devservice-ora/projects/blob/main/jpham-cs-mashup-2011.jpg?raw=true)](https://github.com/devservice-ora/projects/blob/main/jpham-cs-mashup-2015.jpg)
+![Dr. Jim Pham — Ohlone College Computer Science Mashup (1:30)](https://github.com/devservice-ora/projects/blob/main/jpham-cs-mashup-2015.jpg)
 
-🎬 **Jump to Feature (1:30):** [Watch Dr. Jim Pham at 1:30](http://www.youtube.com/watch?v=ZYEP5nT9qFc&t=90s) | 📺 **Full Video:** [Ohlone College Computer Science Mashup](http://www.youtube.com/watch?v=ZYEP5nT9qFc) | 💻 **GitHub:** [devservice-ora](https://github.com/devservice-ora)
+🎬 **Jump to Feature (1:30):** [Watch Dr. Jim Pham at 1:30](http://www.youtube.com/watch?v=ZYEP5nT9qFc&t=90s) | 📺 **Full Video:** [Ohlone College Computer Science Mashup](http://www.youtube.com/watch?v=ZYEP5nT9qFc)
 
 ---
 
 ## 🎥 Feature Details
 
-* **Featured Faculty:** Dr. Jim Pham (Ed.D., MSSE, BSCompE)
-* **Roles:** Adjunct Professor of Computer Science (Ohlone College) & Principal Software Engineer (Oracle)
+* **Roles:** Adjunct Professor of Computer Science
 * **Appearance Timestamp:** [1:30](http://www.youtube.com/watch?v=ZYEP5nT9qFc&t=90s)
 * **Feature Title:** Ohlone College Computer Science Mashup 1179 02 001 FINALpreview4
 * **Organization:** Ohlone eCampus / Ohlone College
 * **Publish Date:** January 13, 2015
-* **Featured Photo:** [jpham-cs-mashup-2011.jpg](https://github.com/devservice-ora/projects/blob/main/jpham-cs-mashup-2011.jpg)
-* **GitHub Profile:** https://github.com/devservice-ora
-* **Source URL:** http://www.youtube.com/watch?v=ZYEP5nT9qFc
 
 ---
 
